@@ -28,3 +28,4 @@ In the grade dashboard there are 4 options. They are rank viewer button, course 
 
 In the admin dashboard there are 4 options. They are course add button, course view button, course update button and course delete button. In the course add button admin can register new courses. In the course view button admin can view the course details of a corresponding course. In the course update button admin can update existing course details. In the course delete button admin can delete an existing course details.<br>
 
+![Control flow of the Application](https://github.com/AarahJF/Student-Grade-Manager/commit/0982499750aad778e3cc8bb8ee192d5b9ef6e8e1)
