@@ -33,3 +33,4 @@ In the admin dashboard there are 4 options. They are course add button, course v
 we have described the flow and the storage of data using the below diagram. Which explains the connection between the application pages and database according to their datas.<br>
 ![Data flow of the Application](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/flow%20of%20data.drawio%20(1).png)
 
+**<h2>Software construction concepts</h2>**
