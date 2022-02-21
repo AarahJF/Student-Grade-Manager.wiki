@@ -191,3 +191,27 @@ we have described the flow and the storage of data using the below diagram. Whic
     <li>Using parseInt() method in Integer class</li>
     <li>Using parseDouble() method in Double class</li>
 </ul>
+
+**<h1>Technology Stack</h1><br>**
+<ul> 
+    <li>UI - Android Studio tool kit</li>
+    <li>Code Behind - Java</li>
+    <li>Service/API
+        <ul>
+            <li>com.google.firebase.database </li>
+            <li>com.google.firebase.auth </li>
+            <li>com.google.firebase.crashlytics </li>
+        </ul>
+    </li>
+    <li>Database - Firebase Realtime database 
+    <ul>
+            <li>JSON tree data structure</li>
+        </ul>
+    </li>
+        
+</ul>
+<br>
+**<h1>Project Time Line</h1><br>**
+![TimeLine](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/TimeLine-1.jpg)
+![TimeLine](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/TimeLine-12.jpg)
+
