@@ -34,3 +34,35 @@ we have described the flow and the storage of data using the below diagram. Whic
 ![Data flow of the Application](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/flow%20of%20data.drawio%20(1).png)
 
 **<h2>Software construction concepts</h2>**
+**<h3>Database Software Constructions</h3>**
+
+
+
+
+**<h3>GUI Components</h3>**
+<ul>
+    <li>Using Button class
+    <ul>
+        <li>overriding setOnClickListener method in button class</li>
+    </ul>
+    </li>
+    
+    <li></li>
+</ul>
+
+**<h3>GUI Construction</h3>**
+<ul>
+    <li>Java classes extends AppCompatActivity, overriding the onCreate() method </li>
+    <li></li>
+
+</ul>
+
+
+
+**<h3>Collections</h3>**
+**<h3>Control Passing</h3>**
+<ul>
+    <li>Creating an instance of Intent class(to move to another activity)</li>
+    <li></li>
+
+</ul>
