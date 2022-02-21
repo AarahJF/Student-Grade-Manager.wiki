@@ -1,4 +1,4 @@
-**<h1>Application Content</h1><br>**
+**<h1>Application Content</h1>**
 
 The aim is to build a mobile application through Android Studio using Java to manage and analyze undergraduate students’ marks.
 This application will be used by undergraduate students themselves. Any undergraduate student can create an account using their email and password in order to use the services of this application. Any user who has an account can enter their marks or GPA and calculate the expected end marks or expected minimum GPA for upcoming semesters. 
@@ -8,7 +8,7 @@ There isn’t any involvement of supervisors, lecturers, etc. To register a deta
 The student batch administrator for each
 batch or student field administrators for each field of the batch register the courses with course ID, course name, course credits, semester, lab marks, assignment, marks, project marks, mid marks and end marks to the application.
 
-**Motivation and Objectives**
+**<h3>Motivation and Objectives</h3>**
 <ul>
     <li>To calculate GPA and end marks</li>
     <li>To store final GPA or end marks</li>
@@ -192,7 +192,7 @@ we have described the flow and the storage of data using the below diagram. Whic
     <li>Using parseDouble() method in Double class</li>
 </ul>
 
-**<h1>Technology Stack</h1><br>**
+**<h1>Technology Stack</h1>**
 <ul> 
     <li>UI - Android Studio tool kit</li>
     <li>Code Behind - Java</li>
@@ -209,7 +209,7 @@ we have described the flow and the storage of data using the below diagram. Whic
         </ul>
     </li>
         
-</ul><br>
+</ul>
 
 **<h1>Project TimeLine</h1>**
 ![TimeLine](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/TimeLine-1.jpg)
