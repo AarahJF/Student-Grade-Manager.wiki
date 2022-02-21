@@ -37,22 +37,22 @@ we have described the flow and the storage of data using the below diagram. Whic
 **<h3>Database Software Constructions</h3>**
 <ul>
     <li>Using FireBaseAuth class
-    <ul>
-        <li>Using signInWithEmailAndPassword() method of FirebaseAuth class</li>
-        <li>Using createUserWithEmailAndPassword() method of FirebaseAuth class</li>
-        <li>Using getException().getMessage() method of FirebaseAuth class(to display error message when signing in)</li>
-        <li>Using getInstance().getCurrentUser() methods of FirebaseAuth class</li>
-        <li>Using getInstance().signOut() method of FirebaseAuth class</li>
-    </ul>
+        <ul>
+            <li>Using signInWithEmailAndPassword() method of FirebaseAuth class</li>
+            <li>Using createUserWithEmailAndPassword() method of FirebaseAuth class</li>
+            <li>Using getException().getMessage() method of FirebaseAuth class(to display error message when signing in)</li>
+            <li>Using getInstance().getCurrentUser() methods of FirebaseAuth class</li>
+            <li>Using getInstance().signOut() method of FirebaseAuth class</li>
+       </ul>
     </li>
     <li>Using DatabaseReference class
-    <ul>
-        <li>Using the setValue() method of FirebaseDatabase.getInstance().getReference()</li>
-        <li>Using getValue method under DataSnapshot class</li>
-        <li>Using addListenerForSingleValueEvent() method under FirebaseDatabase class</li>
-        <li>Using setValue(null) method under DatabaseReference class(remove a node)</li>
-        <li>Using getKey() method under DataSnapshot class</li>
-    </ul>
+        <ul>
+            <li>Using the setValue() method of FirebaseDatabase.getInstance().getReference()</li>
+            <li>Using getValue method under DataSnapshot class</li>
+            <li>Using addListenerForSingleValueEvent() method under FirebaseDatabase class</li>
+            <li>Using setValue(null) method under DatabaseReference class(remove a node)</li>
+            <li>Using getKey() method under DataSnapshot class</li>
+       </ul>
     </li>
     
 </ul>
@@ -60,21 +60,20 @@ we have described the flow and the storage of data using the below diagram. Whic
 **<h3>Other</h3>**
 <ul>
     <li>Using TextUtils class
-    <ul>
-        <li>Using isEmpty() method of TextUtils class to compare strings</li>
-    </ul>
+        <ul>
+             <li>Using isEmpty() method of TextUtils class to compare strings</li>
+        </ul>
     </li>
-
     <li>Using Toast class
-    <ul>
-        <li>Using makeText() method of Toast class(to display a message on the activity)</li>
-    </ul>
+        <ul>
+            <li>Using makeText() method of Toast class(to display a message on the activity)</li>
+        </ul>
     </li>
     <li>Using getApplicationContext() method</li>
     <li>Using StringBuilder class
-    <ul>
-        <li>Using append() method under StringBuilder class</li>
-    </ul>
+        <ul>
+             <li>Using append() method under StringBuilder class</li>
+        </ul>
     </li>
     <li>Using parseInt() method in Integer class</li>
     <li>Using parseDouble() method in Double class</li>
@@ -83,49 +82,48 @@ we have described the flow and the storage of data using the below diagram. Whic
 **<h3>GUI Components</h3>**
 <ul>
     <li>Using Button class
-    <ul>
-        <li>Overriding setOnClickListener method in button class</li>
-    </ul>
+        <ul>
+             <li>Overriding setOnClickListener method in button class</li>
+        </ul>
     </li>
-    
     <li>Using EditText class
-    <ul>
-        <li>Using getText() method of EditText class(to get user input)</li>
-        <li>using setHint() method under EditText class</li>
-    </ul>
+        <ul>
+            <li>Using getText() method of EditText class(to get user input)</li>
+            <li>using setHint() method under EditText class</li>
+        </ul>
     </li>
     <li>Using TextView class
-    <ul>
-        <li>Using setText() method of TextView class(to display text)</li>
-    </ul>
+        <ul>
+            <li>Using setText() method of TextView class(to display text)</li>
+        </ul>
     </li>
     <li>Using  ProgressBar class
-    <ul>
-        <li>Using setVisibility method of progressBar class</li>
-    </ul>
+        <ul>
+             <li>Using setVisibility method of progressBar class</li>
+        </ul>
     </li>
     <li>Using  ImageButton class
-    <ul>
-        <li>Overriding setOnClickListener method in button class</li>
-    </ul>
+        <ul>
+            <li>Overriding setOnClickListener method in button class</li>
+       </ul>
     </li>
     <li>Using AutoCompleteTextView class
-    <ul>
-        <li>Instance of AutoCompleteTextView class(to autocomplete the text)</li>
-    </ul>
+        <ul>
+             <li>Instance of AutoCompleteTextView class(to autocomplete the text)</li>
+        </ul>
     </li>
     <li>Using Spinner class
-    <ul>
-        <li>Spinner class(to display dropdown menu)</li>
-        <li>Using setOnItemSelectedListener() method under Spinner class</li>
-        <li>Using getSelectedItem() method</li>
-    </ul>
+        <ul>
+            <li>Spinner class(to display dropdown menu)</li>
+            <li>Using setOnItemSelectedListener() method under Spinner class</li>
+            <li>Using getSelectedItem() method</li>
+        </ul>
     </li>
     <li>Using CheckBox class
-    <ul>
-        <li>Using isChecked() method</li>
-        <li>Using setChecked() method</li>
-    </ul>
+        <ul>
+           <li>Using isChecked() method</li>
+           <li>Using setChecked() method</li>
+        </ul>
     </li>
 
 </ul>
