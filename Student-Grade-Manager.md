@@ -57,28 +57,6 @@ we have described the flow and the storage of data using the below diagram. Whic
     
 </ul>
 
-**<h3>Other</h3>**
-<ul>
-    <li>Using TextUtils class
-        <ul>
-             <li>Using isEmpty() method of TextUtils class to compare strings</li>
-        </ul>
-    </li>
-    <li>Using Toast class
-        <ul>
-            <li>Using makeText() method of Toast class(to display a message on the activity)</li>
-        </ul>
-    </li>
-    <li>Using getApplicationContext() method</li>
-    <li>Using StringBuilder class
-        <ul>
-             <li>Using append() method under StringBuilder class</li>
-        </ul>
-    </li>
-    <li>Using parseInt() method in Integer class</li>
-    <li>Using parseDouble() method in Double class</li>
-</ul>
-
 **<h3>GUI Components</h3>**
 <ul>
     <li>Using Button class
@@ -190,4 +168,26 @@ we have described the flow and the storage of data using the below diagram. Whic
     </ul>
     </li>
 
+</ul>
+
+**<h3>Other</h3>**
+<ul>
+    <li>Using TextUtils class
+        <ul>
+             <li>Using isEmpty() method of TextUtils class to compare strings</li>
+        </ul>
+    </li>
+    <li>Using Toast class
+        <ul>
+            <li>Using makeText() method of Toast class(to display a message on the activity)</li>
+        </ul>
+    </li>
+    <li>Using getApplicationContext() method</li>
+    <li>Using StringBuilder class
+        <ul>
+             <li>Using append() method under StringBuilder class</li>
+        </ul>
+    </li>
+    <li>Using parseInt() method in Integer class</li>
+    <li>Using parseDouble() method in Double class</li>
 </ul>
