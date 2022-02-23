@@ -209,7 +209,7 @@ we have described the flow and the storage of data using the below diagram. Whic
          </ul>
     </li>        
 </ul>
-![JSON](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/jsontree.jpg)
+![jhsgdh](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/jsontree.jpg)
 
 **<h1>Project Plan</h1>**
 ![TimeLine](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/timeline-1.jpg)
