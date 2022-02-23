@@ -204,13 +204,14 @@ we have described the flow and the storage of data using the below diagram. Whic
         </ul>
     </li>
     <li>Database - Firebase Realtime database 
-    <ul>
+         <ul>
             <li>JSON tree data structure</li>
-![JSON tree](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/jsontree.png)
-        </ul>
-    </li>
-        
+            ![zdkjfhsd](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/jsontree.jpg)
+         </ul>
+    </li>        
 </ul>
+
+
 
 **<h1>Project Plan</h1>**
 ![TimeLine](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/timeline-1.jpg)
