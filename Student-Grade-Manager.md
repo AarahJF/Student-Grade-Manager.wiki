@@ -211,6 +211,6 @@ we have described the flow and the storage of data using the below diagram. Whic
         
 </ul>
 
-**<h1>Project TimeLine</h1>**
+**<h1>Project Plan</h1>**
 ![TimeLine](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/timeline-1.jpg)
 ![TimeLine](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/timeline-new.jpg)
