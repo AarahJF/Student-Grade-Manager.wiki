@@ -206,6 +206,7 @@ we have described the flow and the storage of data using the below diagram. Whic
     <li>Database - Firebase Realtime database 
     <ul>
             <li>JSON tree data structure</li>
+![JSON tree](https://github.com/AarahJF/Student-Grade-Manager/blob/master/wiki%20images/json%20tree.png)
         </ul>
     </li>
         
